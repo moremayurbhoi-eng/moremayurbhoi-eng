@@ -49,11 +49,24 @@ I'm a passionate Java Developer interested in building scalable backend applicat
 
 ## 🚀 Featured Projects
 
-### 1. Smart Banking System
+### 1. Ticket Booking System
+**Java | Spring Boot | React.js | MySQL / H2**
+
+- Full-stack ticket booking application.
+- User registration and authentication.
+- Search routes and view schedules.
+- Seat selection and booking.
+- Simulated payment and ticket download.
+- Booking cancellation and history.
+- Admin dashboard for routes, schedules, users and bookings.
+
+🔗 [View Ticket Booking System](https://github.com/moremayurbhoi-eng/ticket-booking-system)
+
+### 2. Smart Banking System
 **Java | Spring Boot | React.js | MySQL | Spring Security | JWT**
 
 - Full-stack smart banking application.
-- User authentication and secure access using JWT.
+- JWT authentication.
 - Account and transaction management.
 - Money transfer functionality.
 - Fraud detection service.
@@ -61,17 +74,16 @@ I'm a passionate Java Developer interested in building scalable backend applicat
 
 🔗 [View Smart Banking System](https://github.com/moremayurbhoi-eng/smart-banking-system)
 
-### 2. Job Portal System
+### 3. Job Portal System
 **Java | Spring Boot | React | MySQL | JWT**
 
-- Full-stack job portal application.
 - Role-based authentication (Admin, Recruiter and Candidate).
 - Job posting and application management.
 - Resume upload and application tracking.
 
 🔗 [View Job Portal System](https://github.com/moremayurbhoi-eng/Job-Portal-System)
 
-### 3. E-Commerce Website
+### 4. E-Commerce Website
 **Java | Spring Boot | Spring Security | MySQL**
 
 - REST API backend.
@@ -80,7 +92,7 @@ I'm a passionate Java Developer interested in building scalable backend applicat
 
 🔗 [View E-Commerce Website](https://github.com/moremayurbhoi-eng/E-Commerce-Website)
 
-### 4. E-Commerce Fraud Detection
+### 5. E-Commerce Fraud Detection
 **Python | Flask | XGBoost | Machine Learning | MySQL**
 
 - Machine learning-based transaction fraud detection.
@@ -89,7 +101,7 @@ I'm a passionate Java Developer interested in building scalable backend applicat
 
 🔗 [View Fraud Detection Project](https://github.com/moremayurbhoi-eng/E-Commerce-Fraud-Detection-System-Using-Machine-Learrning)
 
-### 5. Student Management System
+### 6. Student Management System
 **React | JavaScript | Vite | Bootstrap**
 
 - Student registration and management.
@@ -110,10 +122,4 @@ I'm a passionate Java Developer interested in building scalable backend applicat
 
 ## 🤝 Connect With Me
 
-- GitHub: [Mayur More](https://github.com/moremayurbhoi-eng)
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/mayur-more-a6b0b738a/)
-- Email: moremayurbhoi@gmail.com
-
----
-
-⭐ Always learning, building and improving my development skills!
+- GitHub: [
