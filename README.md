@@ -110,6 +110,17 @@ I'm a passionate Java Developer interested in building scalable backend applicat
 
 🔗 [View Student Management](https://github.com/moremayurbhoi-eng/student-management)
 
+### 7. Student Validation App
+**React.js | JavaScript | Vite | CSS3**
+
+- Interactive student registration and validation form.
+- Input handling and form validation using React.
+- Responsive user interface.
+- Reusable React components.
+- Fast development environment using Vite.
+
+🔗 [GitHub Repository](https://github.com/moremayurbhoi-eng/student-validation-app)
+
 ---
 
 ## 📊 GitHub Statistics
